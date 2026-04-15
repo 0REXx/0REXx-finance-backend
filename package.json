@@ -3,6 +3,7 @@
   "scripts": {
     "dev": "ts-node-dev --respawn --transpile-only src/index.ts",
     "prisma:generate": "prisma generate",
+    "build": "tsc",
     "prisma:push": "prisma db push"
   },
   "dependencies": {
